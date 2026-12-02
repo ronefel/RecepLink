@@ -26,7 +26,7 @@
         class="mx-auto flex min-h-screen w-full max-w-lg flex-col px-4 py-5"
     >
         {{-- Cabeçalho limpo RecepLink + Guichê + Atendente --}}
-        <header class="rounded-2xl bg-gradient-to-br from-teal-700 to-teal-600 p-5 text-white shadow-md">
+        <header class="rounded-2xl bg-linear-to-br from-teal-700 to-teal-600 p-5 text-white shadow-md">
             <div class="flex items-center justify-between gap-3">
                 <div class="flex items-center gap-2.5">
                     <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-white/15 backdrop-blur-xs">
